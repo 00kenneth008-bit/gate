@@ -122,6 +122,43 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # deploy-pages 已知 bug（actions/deploy-pages#451，修复 PR #455 待合入）：
+      # 上传刚成功，deploy 查 artifact 元数据就返回 0 个——它走的内部接口与
+      # REST API 不同步，REST 上能看到 artifact 不代表它能看到；只重试 deploy
+      # 步骤、绝不重传（重传会产生重复 artifact，反而让查找失败）。退避 5s/20s/60s，
+      # 最后一次不设 continue-on-error，4 次全败才让 job 失败。
+      # 注意：重试成功时 job 的 environment.url（取 steps.deployment 的 page_url）
+      # 会是空的，只影响 GitHub 界面显示的链接，不影响实际发布。
+      - name: Wait before retrying deploy to GitHub Pages
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 5
+
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying deploy to GitHub Pages
+        if: steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Deploy to GitHub Pages (retry 2)
+        id: deployment_retry_2
+        if: steps.deployment_retry_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying deploy to GitHub Pages
+        if: steps.deployment_retry_2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry 3)
+        id: deployment_retry_3
+        if: steps.deployment_retry_2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
       - name: Show site URL
         run: |
