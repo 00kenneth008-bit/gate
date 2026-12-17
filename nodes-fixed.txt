@@ -1,10 +1,10 @@
-saas.sin.fan:443#日本-固定-01$sstp://vpn:vpn@vpn705026594.opengw.net:1774
-www.mfyx.cn:443#日本-固定-02$sstp://vpn:vpn@vpn812639404.opengw.net:1715
+saas.sin.fan:443#日本-固定-01$sstp://vpn:vpn@vpn781255925.opengw.net:1674
+www.mfyx.cn:443#日本-固定-02$sstp://vpn:vpn@vpn397250750.opengw.net:1460
 cf.nyanya.moe:443#美国-固定-01$sstp://vpn:vpn@vpn505746602.opengw.net:1502
-cf.877774.xyz:443#日本-固定-03$sstp://vpn:vpn@vpn227553496.opengw.net:1905
+cf.877774.xyz:443#日本-固定-03$sstp://vpn:vpn@vpn892785171.opengw.net:1209
 cdn.204910.best:443#日本-固定-04$sstp://vpn:vpn@vpn771871278.opengw.net:1980
-cdn.ctn32.us.kg:443#韩国-固定-01$sstp://vpn:vpn@vpn690526002.opengw.net:1222
-p.etime.vip:443#韩国-固定-02$sstp://vpn:vpn@vpn604499835.opengw.net:995
-cmcc.vvvv.ee:443#韩国-固定-03$sstp://vpn:vpn@vpn478260415.opengw.net:995
-cfsaas.080112.xyz:443#韩国-固定-04$sstp://vpn:vpn@vpn917723222.opengw.net:995
+cdn.ctn32.us.kg:443#韩国-固定-01$sstp://vpn:vpn@vpn831866080.opengw.net:995
+p.etime.vip:443#韩国-固定-02$sstp://vpn:vpn@vpn811418738.opengw.net:995
+cmcc.vvvv.ee:443#韩国-固定-03$sstp://vpn:vpn@vpn781709256.opengw.net:995
+cfsaas.080112.xyz:443#韩国-固定-04$sstp://vpn:vpn@vpn289683841.opengw.net:995
 cdn.aneko.ink:443#美国-固定-02$sstp://vpn:vpn@vpn481713062.opengw.net:1763
