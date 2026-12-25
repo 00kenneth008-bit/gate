@@ -1,10 +1,10 @@
-saas.sin.fan:443#俄罗斯-轮换-01$sstp://vpn:vpn@vpn301728836.opengw.net:1591
-www.mfyx.cn:443#俄罗斯-轮换-02$sstp://vpn:vpn@vpn372118668.opengw.net:1723
-cf.nyanya.moe:443#俄罗斯-轮换-03$sstp://vpn:vpn@vpn588690452.opengw.net:1820
-cf.877774.xyz:443#韩国-轮换-04$sstp://vpn:vpn@vpn348580824.opengw.net:995
-cdn.204910.best:443#韩国-轮换-05$sstp://vpn:vpn@vpn887613862.opengw.net:1524
-cdn.ctn32.us.kg:443#韩国-轮换-06$sstp://vpn:vpn@vpn401160899.opengw.net:1230
-p.etime.vip:443#韩国-轮换-07$sstp://vpn:vpn@vpn255201593.opengw.net:1338
+saas.sin.fan:443#LV-轮换-01$sstp://vpn:vpn@vpn842243824.opengw.net:995
+www.mfyx.cn:443#俄罗斯-轮换-02$sstp://vpn:vpn@vpn993539423.opengw.net:1923
+cf.nyanya.moe:443#美国-轮换-03$sstp://vpn:vpn@vpn691589710.opengw.net:1862
+cf.877774.xyz:443#日本-轮换-04$sstp://vpn:vpn@vpn506288440.opengw.net:1598
+cdn.204910.best:443#韩国-轮换-05$sstp://vpn:vpn@vpn189305209.opengw.net:1550
+cdn.ctn32.us.kg:443#日本-轮换-06$sstp://vpn:vpn@vpn506546218.opengw.net:1556
+p.etime.vip:443#韩国-轮换-07$sstp://vpn:vpn@vpn855340230.opengw.net:1295
 cmcc.vvvv.ee:443#日本-轮换-08$sstp://vpn:vpn@vpn778963836.opengw.net:1678
 cfsaas.080112.xyz:443#日本-轮换-09$sstp://vpn:vpn@vpn277254909.opengw.net:1662
 cdn.aneko.ink:443#俄罗斯-轮换-10$sstp://vpn:vpn@vpn420948767.opengw.net:1470
